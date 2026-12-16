@@ -1,7 +1,6 @@
 ---
 layout: problem
 title: Something Fishy
-date: 2026-12-16
 summary: Can you predict where a school of fish will be at noon from two morning sonar scans?
 ---
 Bancho wants yellow tang for the lunch special. Dave has two sonar scans of the Blue Hole and one question. Where should he look at noon?
