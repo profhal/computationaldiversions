@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} · ProfHal</title>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<nav><a href="https://profhal.github.io/">ProfHal</a> / <a href="{{ '/' | relative_url }}">{{ site.title }}</a></nav>
+<main><h1>{{ page.title | escape }}</h1>
+{{ content }}
+</main>
+</body>
+</html>

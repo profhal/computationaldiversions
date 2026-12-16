@@ -1,0 +1,6 @@
+title: Computational Diversions
+url: https://profhal.github.io
+baseurl: /computationaldiversions
+port: 4001
+future: true
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

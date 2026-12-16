@@ -1,0 +1,10 @@
+body{margin:auto;max-width:42rem;padding:5vh 6vw;background:#fffcf5;color:#242137;font:1.15rem/1.65 Georgia,serif}
+nav,small{font:600 .9rem system-ui;color:#665b73}
+nav{padding-bottom:1rem;border-bottom:4px solid #e6ac34}
+a{color:#542682;text-underline-offset:.2em}
+a:hover{color:#903a16}
+h1,h2{line-height:1.12;color:#422060}
+h1{font-size:clamp(2.25rem,7vw,3.5rem);letter-spacing:-.035em}
+article,hr{border:0;border-top:1px solid #cebfda;margin:2rem 0;padding-top:1rem}
+article h2{margin:.45rem 0}
+pre{overflow:auto;background:#28203c;color:#ffe49a;padding:1rem;line-height:1.3}
