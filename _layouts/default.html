@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} · ProfHal</title>
 <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
-</head>
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+
+<script defer
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script></head>
 <body>
 <nav><a href="https://profhal.github.io/">ProfHal</a> / <a href="{{ '/' | relative_url }}">{{ site.title }}</a></nav>
 <main><h1>{{ page.title | escape }}</h1>
