@@ -219,6 +219,15 @@ Each fish may be used at most once.
 
 The input format is identical to that of Part 2.
 
+[Sample Input](part03-sample.txt)<br/>
+[Puzzle Input](part03-puzzle.txt)
+
+<details>
+  <summary>Reveal Puzzle Answer</summary>
+  <p><em>TBD</em></p>
+</details>
+
+
 ---
 
 
@@ -276,6 +285,15 @@ Dave makes a mental note to spend less time planning tomorrow's menu.
 Given a sonar image, a collection of recipes, and an ordered list of customer preferences, determine the total revenue generated during the evening.
 
 The sonar image, collection of recipes, and list of customer preferences are separated by single blank lines.
+
+[Sample Input](part04-sample.txt)<br/>
+[Puzzle Input](part04-puzzle.txt)
+
+<details>
+  <summary>Reveal Puzzle Answer</summary>
+  <p><em>TBD</em></p>
+</details>
+
 
 ---
 
@@ -346,13 +364,14 @@ However, Dave still has room in his cargo box. If Dave were to collect one fish 
 
 As it turns out, **181** is the maximum revenue Bancho can generate given the available fish and the capacity of Dave's cargo box.
 
+<!--
 <details>
   <summary>Hint</summary>
   <p>
     Consider using <a href="../discussions/backtracking.html">backtracking</a> to explore the possible contents of Dave's cargo box.
   </p>
 </details>
-
+-->
 
 ### Your Task
 
@@ -366,6 +385,14 @@ The input consists of six sections, each separated by a single blank line.
 - The sonar image from Dave's second dive.
 - The weight of each species of fish.
 - A single positive integer representing the capacity of Dave's cargo box.
+
+[Sample Input](part05-sample.txt)<br/>
+[Puzzle Input](part05-puzzle.txt)
+
+<details>
+  <summary>Reveal Puzzle Answer</summary>
+  <p><em>TBD</em></p>
+</details>
 
 ---
 

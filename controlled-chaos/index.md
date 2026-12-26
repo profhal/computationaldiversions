@@ -346,7 +346,9 @@ Any original altitude assignments may be disregarded.
 [Sample Input](part05-sample.txt)<br/>
 [Puzzle Input](part05-puzzle.txt)
 
+<!--
 <details>
   <summary>Reveal Puzzle Answer</summary>
   <p>???</p>
 </details>
+-->
