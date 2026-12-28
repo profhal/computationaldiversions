@@ -200,6 +200,14 @@ The packages weighing 28 (id: 427183956) and 32 (id: 483729156) ounces appear in
 
 The sum of the new column is **256** ounces.
 
+<details>
+  <summary>Hint</summary>
+  <p>
+    Consider using <a href="../discussions/prefix-sums.html">prefix sums</a>.
+  </p>
+</details>
+
+
 ### Your Task
 
 For each inquiry, determine the combined weight of all packages whose tracking numbers fall within the specified range, including both endpoints. An inquiry with no matching packages contributes zero.
