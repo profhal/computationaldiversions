@@ -290,7 +290,7 @@ The two radar images and the collection of altitude records are separated by sin
 
 ---
 
-## Part 5 — Conflict Resolution
+## Part 5 — Conflict Resolution<br /><span style="color:#AA0000">[IN DEVELOPMENT]</span>
 
 Your software has successfully identified all projected conflicts within the monitored airspace. Your supervisor is pleased. The demonstration appears to be going well.
 
@@ -346,9 +346,7 @@ Any original altitude assignments may be disregarded.
 [Sample Input](part05-sample.txt)<br/>
 [Puzzle Input](part05-puzzle.txt)
 
-<!--
 <details>
   <summary>Reveal Puzzle Answer</summary>
-  <p>???</p>
+  <p><em>TBD</em></p>
 </details>
--->
